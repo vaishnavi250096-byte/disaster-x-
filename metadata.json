@@ -1,0 +1,6 @@
+{
+  "name": "DISASTER-X AI",
+  "description": "Agentic AI-Powered Disaster Assessment and Emergency Response Command Centre.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
